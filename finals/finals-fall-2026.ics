@@ -1,0 +1,487 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Finals Fall 2026//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Finals Fall 2026
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:finals2026-00-15df316b-4d07-54ec-bac5-f1f476ea42ca@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261211T080000
+DTEND;TZID=America/Chicago:20261211T110000
+SUMMARY:ARTH 240 FINAL EXAM
+LOCATION:316 Art and Design Building (class room\; confirm with O'Brien)
+DESCRIPTION:Registrar slot for TR 11:00 classes (first meets Tuesday): Fri 
+ Dec 11\, 8-11 am.\nFormat (your notes): 5-min single painting\, 5-min unkn
+ own painting\, three 10-min comparisons\, long essay. Lecture 24 slide 19 
+ says 6/6 min and TWO long essays - ask O'Brien which is current.\nArtist\,
+  title\, date on every image except the unknown. Complete sentences.\nBrin
+ g: pens\, ID.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH 240 FINAL EXAM
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH 240 FINAL EXAM
+TRIGGER:-PT90M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-01-c47a6fef-7a60-526f-99b8-caf80b8d6f9d@claude
+DTSTAMP:20261204T234500Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:DUE: PEP written description draft (DANC 246)
+DESCRIPTION:Canvas. Submit "PEP written description - first draft.pptx" (22
+  slides). The more you include\, the more feedback you get for the final.
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-02-1a5791e2-6f20-5971-b8cd-81adbc8b4ab8@claude
+DTSTAMP:20261204T234500Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:DUE: Backwards design lesson plan (DANC 370 Articulate)
+DESCRIPTION:Canvas. Lesson plan for your spring semester from your learning
+  outcomes: knowledge to be gained\, essential question\, self-assessment p
+ lan\, learning activities.
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-03-36615495-133c-53da-97fa-a664fc502cec@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261209T124500
+DTEND;TZID=America/Chicago:20261209T130000
+SUMMARY:DUE 1 pm: Anatomy portfolio (DANC 246)
+DESCRIPTION:Booklet of the whole semester's work\, organized by units. Flas
+ hcards in sheet protectors. Typed course notes annotated by hand.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DUE 1 pm: Anatomy portfolio (DANC 246)
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DUE 1 pm: Anatomy portfolio (DANC 246)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-04-bd305755-911c-52fb-b345-4d168b2fe19c@claude
+DTSTAMP:20261204T234500Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:DUE: PEP final project (DANC 246)
+DESCRIPTION:Canvas: attach the PowerPoint with the movement analyses as ext
+ ra slides\, plus the unlisted YouTube link to the video.
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-05-fdfa5066-c197-5059-9f49-d1ca046b45d3@claude
+DTSTAMP:20261204T234500Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:DUE: Self-assessment rubric (DANC 370 Articulate)
+DESCRIPTION:Canvas\, 11:59 pm. Rubric for judging at the end of spring whet
+ her your junior spring worked\, built from your articulated goals\, learni
+ ng outcomes and revised JSAP.
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-06-db92f1f0-27ea-5a29-8920-428a6a57675d@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261204T180000
+DTEND;TZID=America/Chicago:20261204T191500
+SUMMARY:Anatomy: film PEP video (if not done)
+LOCATION:Home
+DESCRIPTION:Planned film day. Run the timed 20-minute sequence (PEP 20-minu
+ te sequence plan): hip IR in flexion\, IR bridge with block\, swimming\, p
+ rone back extension\, supine + prone chin tucks. Get clean angles for the 
+ bridge and the back extension\, since the movement analyses cover those tw
+ o.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: film PEP video (if not done)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-07-9542c9f6-790b-5753-861f-c724b0082d38@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261204T194500
+DTEND;TZID=America/Chicago:20261204T211500
+SUMMARY:ARTH study 1: Anki + study guide (July Monarchy\, Realism\, Manet)
+DESCRIPTION:ARTH240_Final.apkg\, subdecks: July Monarchy & Second Republic 
+ (13)\, Realism (11)\, Manet (6). Read the matching sections of the study g
+ uide: https://claude.ai/artifact/RCfSRtmEVaj5zt8FKLDDKV\nGoal: artist\, ti
+ tle\, date for all 30 on sight. Note the lecture frameworks: Baudelaire's 
+ four points\, 1848 chronology\, Burial at Ornans\, Millet vs Breton\, nude
+  vs naked (Olympia).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 1: Anki + study guide (July Monarchy\, Realism\, Man
+ et)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-08-c5d3b786-77fa-5808-98f1-a7fd3e71af83@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261205T100000
+DTEND;TZID=America/Chicago:20261205T120000
+SUMMARY:Anatomy: finish PEP written draft
+DESCRIPTION:"PEP written description - first draft.pptx" (22 slides). Check
+  every rubric element is there (why the three body areas\, exercise descri
+ ptions\, progressions)\, add the two movement analyses as slides\, add sti
+ lls from the video. Files: ~/Downloads/Danc 246 Final Project.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: finish PEP written draft
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-09-fef9fc6c-3483-5832-b9df-03d8c2ef7e8b@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261205T170000
+DTEND;TZID=America/Chicago:20261205T183000
+SUMMARY:ARTH study 2: Anki Impressionism + Cézanne
+DESCRIPTION:Subdecks Impressionism (20) and Cézanne (6)\, plus a review of
+  yesterday's 30. Study guide sections\; lecture frameworks: Monet Women in
+  the Garden formal list\, Haussmannization\, the Commune\, Impressionist e
+ xhibition facts\, Cézanne's four aspects.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 2: Anki Impressionism + Cézanne
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-10-9d2caee9-ad54-596c-9fa0-e4596acb998b@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261206T100000
+DTEND;TZID=America/Chicago:20261206T113000
+SUMMARY:Anatomy: polish + submit PEP draft
+DESCRIPTION:Proofread\, check citations\, export\, submit on Canvas (due to
+ day).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: polish + submit PEP draft
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-11-33f1e544-5dcb-5750-b645-bb026998ae80@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261206T130000
+DTEND;TZID=America/Chicago:20261206T160000
+SUMMARY:DANC 441 final paper: work block 1
+DESCRIPTION:Final draft due Tue Dec 15. Revise using the Nov 18 peer review
+  and instructor comments.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DANC 441 final paper: work block 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-12-a6cc7b8d-8f63-5d19-a179-ab70b21b8093@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261206T163000
+DTEND;TZID=America/Chicago:20261206T180000
+SUMMARY:Articulate: draft backwards design lesson plan
+DESCRIPTION:From your JSAP final and learning-outcomes mapping (UIUC Dance 
+ BFA outcomes #1-#8). Four required parts: knowledge to be gained\, essenti
+ al question\, self-assessment plan\, learning activities. Use the examples
+  in the Canvas prompt as the model.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Articulate: draft backwards design lesson plan
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-13-a9d672a0-4a29-5d10-8d16-03732de02e1e@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261206T190000
+DTEND;TZID=America/Chicago:20261206T203000
+SUMMARY:ARTH study 3: Anki Neo-Impressionism + Van Gogh/Gauguin\, full deck
+DESCRIPTION:Subdecks Neo-Impressionism (3) and Van Gogh & Gauguin (10)\; th
+ en the whole 69-work deck. These two libraries have no lecture slides\, so
+  lean on the study guide. Mark the works you miss twice.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 3: Anki Neo-Impressionism + Van Gogh/Gauguin\, full 
+ deck
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-14-9c6de4d4-387f-5082-8696-d3a64c9189ac@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261207T171500
+DTEND;TZID=America/Chicago:20261207T181500
+SUMMARY:Articulate: finish + submit lesson plan
+DESCRIPTION:Due today on Canvas.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Articulate: finish + submit lesson plan
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-15-efb41101-95c4-516c-9c33-0811b529d77f@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261207T193000
+DTEND;TZID=America/Chicago:20261207T210000
+SUMMARY:ARTH study 4: timed comparison essays
+DESCRIPTION:Write three comparisons by hand\, 10 minutes each\, from the st
+ udy guide's list of 13\, then check them against the guide's versions. The
+ n two 5-min single-painting essays. Artist\, title\, date on every one\; c
+ omplete sentences.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 4: timed comparison essays
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-16-c348654d-ccdb-5ed6-92cd-63daafa092d7@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261208T123000
+DTEND;TZID=America/Chicago:20261208T141500
+SUMMARY:Anatomy: assemble portfolio
+DESCRIPTION:Due tomorrow 1 pm. Organize the semester by units\; flashcard p
+ rintables in sheet protectors\; course-notes PDF annotated by hand. Print 
+ anything missing today.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: assemble portfolio
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-17-e1676c12-275d-5baf-abd6-9499a8202d97@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261208T142000
+DTEND;TZID=America/Chicago:20261208T144500
+SUMMARY:Anatomy: PEP 20-min sequence
+DESCRIPTION:Scheduled pre-rehearsal (Tue). Run the timed sequence once.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: PEP 20-min sequence
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-18-51c29068-9d60-55bd-8f58-a7fadad5cf44@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261208T193000
+DTEND;TZID=America/Chicago:20261208T210000
+SUMMARY:ARTH study 5: long-essay outlines + unknown-painting drill
+DESCRIPTION:If O'Brien handed out the long-essay prompts in class today\, o
+ utline each with 3-4 works and the lecture framework that fits. If not\, o
+ utline the study guide's four long-essay themes.\nUnknown-painting drill: 
+ use the guide's table\; for each\, practise naming the movement\, likely a
+ rtist and the visual evidence.\nAsk in class today: one long essay or two?
+  5- or 6-minute short sections? Exam room?
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 5: long-essay outlines + unknown-painting drill
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-19-c1ada1ca-78de-5c6c-8d95-e8127cbf0094@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261209T190000
+DTEND;TZID=America/Chicago:20261209T210000
+SUMMARY:ARTH study 6: full practice exam (timed)
+DESCRIPTION:Exam order\, timed\, by hand: 1 single painting (5-6 min)\, 1 u
+ nknown (5-6 min)\, 3 comparisons (10 min each)\, long essay(s). Pick image
+ s at random from the Anki deck. Afterwards\, list what you blanked on\; th
+ at list is tomorrow's review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 6: full practice exam (timed)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-20-19859283-78c0-564b-be97-297fb6750141@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261210T093000
+DTEND;TZID=America/Chicago:20261210T120000
+SUMMARY:ARTH study 7 (reading day): weak spots + dates
+DESCRIPTION:Work from last night's blank list. Anki: all lapsed cards. Date
+ s: learn the library dates (the guide flags 15 where slide and library dif
+ fer\; library dates are the safe answer). Re-read the lecture frameworks: 
+ effect of the real (Gérôme)\, Modernism definition\, Baudelaire\, Haussm
+ ann.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 7 (reading day): weak spots + dates
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-21-3c237c84-456b-532f-a00b-7574dc575a15@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261210T121500
+DTEND;TZID=America/Chicago:20261210T124000
+SUMMARY:Anatomy: PEP 20-min sequence
+DESCRIPTION:Scheduled pre-rehearsal (Thu). Also a study break.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: PEP 20-min sequence
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-22-994a25d7-3ea9-5322-811e-b177151f049e@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261210T133000
+DTEND;TZID=America/Chicago:20261210T144500
+SUMMARY:ARTH study 8: comparisons + long essay rehearsal
+DESCRIPTION:Two more timed comparisons on pairs you haven't written yet. Ta
+ lk through each long-essay outline aloud once. Then stop\; tonight is a li
+ ght Anki pass only and an early night.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH study 8: comparisons + long essay rehearsal
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-23-3a0dafbe-5812-5ce5-8237-a05a0db0ae67@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261210T200000
+DTEND;TZID=America/Chicago:20261210T204500
+SUMMARY:ARTH: light Anki pass\, then sleep
+DESCRIPTION:One pass through due cards. Lay out pens and ID. Exam is 8 am.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH: light Anki pass\, then sleep
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-24-dfdafac8-dc00-5239-ba98-86b805c7b23b@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261211T070000
+DTEND;TZID=America/Chicago:20261211T073500
+SUMMARY:ARTH: warm-up before exam
+DESCRIPTION:Breakfast. 15 minutes of Anki on the cards you missed most. No 
+ new material. Leave for 316 Art and Design Building.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARTH: warm-up before exam
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-25-cbf0b7e8-a99e-581f-9fb3-d7ea21b944e7@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261211T170000
+DTEND;TZID=America/Chicago:20261211T172500
+SUMMARY:Anatomy: PEP 20-min sequence
+LOCATION:Home
+DESCRIPTION:Last scheduled pre-rehearsal (Fri\, at home).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: PEP 20-min sequence
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-26-d2f90760-cda7-5646-bc11-a582f45c51e0@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261212T100000
+DTEND;TZID=America/Chicago:20261212T120000
+SUMMARY:Anatomy: PEP final - video upload + slides
+DESCRIPTION:Fold the draft feedback into the PowerPoint. Movement analyses 
+ (IR bridge with block\, prone back extension) as extra slides. Trim the vi
+ deo\, upload to YouTube as unlisted\, put the link in the deck and the sub
+ mission. Extra credit: choreographic exploration\, if you're doing it.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: PEP final - video upload + slides
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-27-b840f1d3-c02c-53d2-b39a-54773fd8095e@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261212T130000
+DTEND;TZID=America/Chicago:20261212T160000
+SUMMARY:DANC 441 final paper: work block 2
+DESCRIPTION:Final draft due Tue Dec 15.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DANC 441 final paper: work block 2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-28-ba38e777-841d-5f81-9f0d-c81db4d58528@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261213T110000
+DTEND;TZID=America/Chicago:20261213T120000
+SUMMARY:Anatomy: final check + submit PEP
+DESCRIPTION:Check against the rubric (210 pts)\, open the YouTube link in a
+  private window to confirm it plays\, submit on Canvas.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anatomy: final check + submit PEP
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-29-7260284b-1bf0-51cc-adbb-4cb966d0af40@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261213T140000
+DTEND;TZID=America/Chicago:20261213T153000
+SUMMARY:Articulate: draft self-assessment rubric
+DESCRIPTION:Rows = your learning outcomes and goals from Goal Articulation\
+ , the JSAP final and the lesson plan\; columns = levels of success\; concr
+ ete evidence for each cell (e.g. performances\, papers\, the SYSTEM5 proto
+ type\, THEA 462 work).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Articulate: draft self-assessment rubric
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finals2026-30-22400ecf-d4ee-562a-8a97-ea6a06932d6f@claude
+DTSTAMP:20261204T234500Z
+DTSTART;TZID=America/Chicago:20261214T100000
+DTEND;TZID=America/Chicago:20261214T110000
+SUMMARY:Articulate: finish + submit rubric
+DESCRIPTION:Due tonight 11:59 pm on Canvas. Leaves the rest of the day for 
+ the DANC 441 paper (due Dec 15).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Articulate: finish + submit rubric
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
